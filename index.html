@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#fff0f5" />
+  <meta name="description" content="A tiny, snow-filled friendship letter made just for you." />
+  <title>A Little Something For My Bestie 💗</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Great+Vibes&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <canvas id="snow" aria-hidden="true"></canvas>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <img class="sticker sticker-top" src="assets/bubududu.gif" alt="Cute waving bear sticker" />
+  <img class="sticker sticker-bottom" src="assets/bubududu.gif" alt="Cute bear sticker" />
+
+  <main class="app-shell">
+    <section class="screen active" id="welcome" aria-labelledby="welcome-title">
+      <div class="tiny-label"><span>✦</span> a tiny website, a big feeling <span>✦</span></div>
+      <div class="hero-heart" aria-hidden="true">♡</div>
+      <h1 id="welcome-title">Hey, bestie<span class="pink-dot">.</span></h1>
+      <p class="intro">I made a little something for you.<br>Just you, me, and a whole lot of memories. 🥹</p>
+      <div class="envelope">🎁</div>
+      <button class="primary-btn" id="startBtn">Open your little surprise <span>♡</span></button>
+      <p class="micro-copy">made with extra care & zero chill</p>
+    </section>
+
+    <section class="screen" id="questions" aria-live="polite">
+      <div class="progress-wrap"><span id="progressText">QUESTION 1 OF 4</span><div class="progress-track"><div id="progressFill"></div></div></div>
+      <div class="question-card">
+        <div class="question-emoji" id="questionEmoji">💗</div>
+        <p class="eyebrow">be honest, buddy</p>
+        <h2 id="questionTitle">Am I your best friend?</h2>
+        <p class="question-sub" id="questionSub">Choose wisely… I might get emotional.</p>
+        <div class="answer-area" id="answerArea">
+          <button class="answer-btn yes-btn" id="yesBtn">YES, obviously! 🤝</button>
+          <button class="answer-btn no-btn" id="noBtn">No 🙄</button>
+        </div>
+        <p class="feedback" id="feedback" aria-live="polite"></p>
+      </div>
+      <div class="little-note">psst… there's only one correct answer 😌</div>
+    </section>
+
+    <section class="screen" id="finale" aria-labelledby="final-title">
+      <div class="memory-backdrop" aria-hidden="true">
+        <img class="memory-backdrop-blur" id="backdropBlur" src="assets/photo-01.webp" alt="" />
+        <img class="memory-backdrop-photo" id="backdropPhoto" src="assets/photo-01.webp" alt="" />
+        <div class="memory-backdrop-tint"></div>
+      </div>
+      <div class="final-heading">
+        <p class="eyebrow">my favourite memories, always</p>
+        <h1 id="final-title">Friends <em>foreverrrrr</em> <span>♡</span></h1>
+        <p class="final-sub">A little collection of my favourite yous. Every single one is a keeper. 🥰</p>
+      </div>
+      <div class="slideshow-card">
+        <div class="photo-stage">
+          <img id="slideImage" src="assets/photo-01.webp" alt="A favourite photo" />
+          <div class="photo-glow"></div>
+          <button class="slide-arrow prev" id="prevBtn" aria-label="Previous photo">‹</button>
+          <button class="slide-arrow next" id="nextBtn" aria-label="Next photo">›</button>
+          <div class="photo-count" id="photoCount">01 / 12</div>
+          <div class="photo-caption" id="photoCaption">the prettiest smile 💗</div>
+        </div>
+        <div class="slide-controls"><div class="dots" id="slideDots"></div><button id="playBtn" class="play-btn" aria-label="Pause slideshow">Ⅱ</button></div>
+      </div>
+      <div class="love-note"><span>♡</span><p>In case you ever forget: you're my favourite notification, my safest person, and my happiest partner in crime.</p><span>♡</span></div>
+      <div class="final-footer">forever your biggest fan <span>✧</span> high five</div>
+      <button class="replay-btn" id="replayBtn">watch it again ↻</button>
+    </section>
+  </main>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="script.js"></script>
+</body>
+</html>
